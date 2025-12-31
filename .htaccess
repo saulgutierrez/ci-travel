@@ -1,0 +1,5 @@
+RewriteEngine On
+RewriteBase /ci-travel
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ /ci-travel/index.php/$1 [L]
