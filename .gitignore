@@ -1,0 +1,30 @@
+# ---------------------
+# CodeIgniter 4 ignore
+# ---------------------
+
+# Composer dependencies
+/vendor/
+# Framework system folder
+/system/
+
+# Environment file
+.env
+
+# Writable subfolders that must not be versioned
+writable/cache/*
+writable/logs/*
+writable/session/*
+writable/uploads/*
+
+# Allow index.html placeholders if present
+!writable/*/index.html
+
+# Node (if you use npm for frontend assets)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHPUnit cache
+.phpunit.result.cache
